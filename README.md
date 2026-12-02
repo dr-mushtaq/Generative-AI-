@@ -261,6 +261,10 @@ In this module, you will explore the foundational techniques and tools that enab
 |**✅7-PEFT techniques 1 LoRA**| [1](https://drive.google.com/file/d/1ZPiVmspmIuWXYxSLcI5wj1Y7nHAtXbE-/view?usp=)[-2](https://youtu.be/uCNXFxQw1g0?si=MJ7Kr1XRzVaxhYMt) |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Computer-Vision-/blob/main/Introduction_to_Computer_Vision.ipynb)|[Note](https://coursesteach.com/mod/page/view.php?id=10675&forceview=1)|[1](https://youtu.be/1jReCwBgM84?si=605k5GHwKv0IYUOd)[-2](https://youtu.be/YJNw1Q3t6ZY)|
 |**✅8-PEFT techniques 2 Soft prompts**| [1](https://drive.google.com/file/d/1jXUQM7hvhVhJRFopmwHReZLxn6vua3Ib/view?usp=sharing)[-2](https://youtu.be/oe5uu26Tmys?si=CL9iYUFmPYvtZftb) |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Computer-Vision-/blob/main/Introduction_to_Computer_Vision.ipynb)|[Note](https://coursesteach.com/mod/page/view.php?id=10675&forceview=1)|[1](https://youtu.be/1jReCwBgM84?si=605k5GHwKv0IYUOd)[-2](https://youtu.be/YJNw1Q3t6ZY)|
 
+## 👁️ Chapter4: - **🔹 Chapter 3: Reinforcement learning from human feedback**
+| Topic Name/Tutorial | Video | Code | Note|Extra Resoruces|
+|---|---|---|---|---|
+|**✅1-Aligning models with human values**| [1](https://drive.google.com/file/d/1RrmGHX7QQmptIcanNPlNIAXNVoUtDTFP/view?usp=sharing)[-2](https://youtu.be/dI0yXuZSi78?si=pCdbkGav1nm0739V) |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Computer-Vision-/blob/main/Introduction_to_Computer_Vision.ipynb)|[Note](https://coursesteach.com/mod/page/view.php?id=10541)|[1](https://substack.com/home/post/p-190176274)|
 
 </details>
 
