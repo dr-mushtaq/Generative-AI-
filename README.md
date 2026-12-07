@@ -329,6 +329,12 @@ In this module, you will explore the foundational techniques and tools that enab
 |[**✅6-Foundations of Large Language Models and the Transformer Revolution BY AI tutor**](https://www.uphop.ai/app/c/technical_deep_dive_into_generative_ai?code=cHVMT))|Road Map on Coggle|---|
 |[**✅7-Hugging Face**](https://huggingface.co/blog?utm_source=linkedin))|Community Blog & Articles|---|
 |[**✅8-Zero to AI**](https://zero-to-ai.dev/10-specializations)|Zero to AI is a free, open-source AI course and machine learning curriculum for learning Python, data science, deep learning, large language models (LLMs), retrieval-augmented generation (RAG), AI agents, prompt engineering, fine-tuning, and MLOps through 950+ hands-on Jupyter notebooks.|---|
+|[**✅1- Generative AI Explained (2 Hours, Free)**](https://lnkd.in/gq7MBdGQ)|by NVIDIA, YouTube|Pending|
+|[**✅2- Building A Brain in 10 Minutes (10 Minutes, Free)**](https://lnkd.in/gSGRTbie)|by NVIDIA, YouTube|Pending|
+|[**✅3- Getting Started with AI on Jetson Nano (8 Hours, Free)**](https://lnkd.in/gTcctpym)|by NVIDIA, YouTube|Pending|
+|[**✅4- Building RAG Agents with LLMs (8 Hours, $90)**](https://lnkd.in/g9xzXUeu)|by NVIDIA, Online Course|Pending|
+|[**✅5- Accelerate Data Science Workflows with Zero Code Changes (1 Hour, Free)**](https://lnkd.in/gyzenAtt)|by NVIDIA, Online Course|Pending|
+|[**✅6- AI Infrastructure and Operations Fundamentals (7 Hours, $50)**](https://lnkd.in/gXhDiyEc)|by NVIDIA, Online Course|Pending|
 
 ##  🔹Chapter2: - **Important Tutorial**
 | Title/link| Description | Code |
