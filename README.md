@@ -315,6 +315,12 @@ In this module, you will explore the foundational techniques and tools that enab
 |[**✅🌟60- Getting Started with Vector Databases and AI Embeddings**](https://www.coursera.org/organizations/pakistan/learn/packt-getting-started-with-vector-databases-and-ai-embeddings-mmi6s?utm_source=impact&utm_campaignid=thecleverprogrammer&utm_content=b2c&irclickid=RZwSoFXFExyZTfw33IVUpxatUkrUJ4T3GQ0Wyo0&afsrc=1&utm_campaign=3401872&irgwc=1&utm_medium=partners&utm_term=14726_CR_1164545_)|by NVIDIA, NeMo Training Resources|Pending|
 |[**✅🌟60-Advanced RAG with Vector Databases and Retrievers**](https://www.coursera.org/organizations/pakistan/learn/advanced-rag-with-vector-databases-and-retrievers?utm_source=impact&utm_campaignid=thecleverprogrammer&utm_content=b2c&irclickid=RZwSoFXFExyZTfw33IVUpxatUkrUJ9wOGQ0Wyo0&afsrc=1&utm_campaign=3401872&irgwc=1&utm_medium=partners&utm_term=14726_CR_1164545_)|by NVIDIA, NeMo Training Resources|Pending|
 |[**✅🌟Generative AI Advanced Fine-Tuning for LLMs**](https://www.coursera.org/learn/generative-ai-advanced-fine-tuning-for-llms?irclickid=RwdUCuXvfxyZRr-U1sVnd0wOUkrU5LSXGQ0gUM0&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=3401872&utm_content=b2c&utm_campaignid=thecleverprogrammer&utm_term=14726_CR_1164545__)|by NVIDIA, NeMo Training Resources|Pending|
+|[**1- What Is RAG? (NVIDIA)**](https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/)|by NVIDIA,Article| Pending|
+|[**2- Chunking Strategies for LLM Applications**](https://www.pinecone.io/learn/chunking-strategies/)|by Pinecone,Article| Pending|
+|[**3- Advanced Retrieval for AI with Chroma**](https://www.deeplearning.ai/short-courses/advanced-retrieval-for-ai/)|by DeepLearning.AI,Free Short Course| Pending|
+|[**4- Introducing Contextual Retrieval**](https://www.anthropic.com/research/contextual-retrieval)|by Anthropic,Article| Pending|
+|[**5- Build a Custom RAG Agent with LangGraph**](https://docs.langchain.com/oss/python/langgraph/agentic-rag)|by LangChain,Tutorial| Pending|
+|[**6- Ragas Metrics**](https://docs.ragas.io/en/stable/concepts/metrics/index.html)|by Ragas,Documentation| Pending|
 
 
 
