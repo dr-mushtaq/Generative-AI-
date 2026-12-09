@@ -216,6 +216,7 @@ In this module, you will explore the foundational techniques and tools that enab
 | Topic Name/Tutorial | Video | Code | Note|Extra Resoruces|
 |---|---|---|---|---|
 |**✅1-Aligning models with human values**| [1](https://drive.google.com/file/d/1RrmGHX7QQmptIcanNPlNIAXNVoUtDTFP/view?usp=sharing)[-2](https://youtu.be/dI0yXuZSi78?si=pCdbkGav1nm0739V) |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Computer-Vision-/blob/main/Introduction_to_Computer_Vision.ipynb)|[Note](https://coursesteach.com/mod/page/view.php?id=10541)|[1](https://substack.com/home/post/p-190176274)|
+|**✅2-Reinforcement learning from human feedback (RLHF)**| [1](https://drive.google.com/file/d/1bjYi5GKxVX0nJ3S_a2jJeGccgDpRGjIp/view?usp=sharing)[-2](https://youtu.be/P_eNmzI_O4o?si=FgkJv8HgDJqynl2t) |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Computer-Vision-/blob/main/Introduction_to_Computer_Vision.ipynb)|[Note](https://coursesteach.com/mod/page/view.php?id=10541)|[1](https://substack.com/home/post/p-190176274)|
 
 </details>
 
